@@ -7,3 +7,9 @@ Leader : Muhammad Syahiran Nazwa bin Sha'ari WIF170103
 4. AHMAD AL FAEIQ BIN RAHMAT (WIF170007) 
 5. MUHAMAD AIMAN BIN SHAMSUDIN (WIF170089)
 
+Responsibility
+shah - be a good leader and ensure each group member perform their own task
+
+Contribution
+shah - 
+
