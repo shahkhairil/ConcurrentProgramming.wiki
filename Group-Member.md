@@ -13,14 +13,14 @@
 Role 
 
 
-| NAME  | ROLE |
-| ------------- | ------------- |
-| XXX  | Leader |
-| XXX  | Programmer  |
-| XXX  | Programmer  |
-| XXX  | Programmer  |
-| XXX  | Designer |
-| XXX  | Video Editor |
+| NAME  | ROLE | RESPONSIBILITY |
+| --- | --- | --- |
+| MUHAMMAD SYAHIRAN NAZWA BIN SHA'ARI | Leader | XXX |
+| MUHAMMAD FIRDAUS BIN ROSLY | Programmer  | XXX |
+| MUHAMMAD KHAIRUL BIN HAMZAH | Programmer  | XXX |
+| MUHAMMAD SYAMIL BIN HANIF | Tester | Ensure that the game meet requirements and that it is free of bugs, errors and defects.|
+| MUHAMAD AIMAN BIN SHAMSUDIN | Designer | XXX |
+| AHMAD AL FAEIQ BIN RAHMAT | Video Editor | XXX |
 
 * Programmer
 * Designer
