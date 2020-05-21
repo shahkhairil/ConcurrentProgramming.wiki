@@ -4,7 +4,7 @@ Week 6 - Form a group and assign roles
 
 Week 7 - Discuss the requirements
 
-week 8 -
+week 8 - Discuss the requirements
 
 Week 9 - Demonstration
 
