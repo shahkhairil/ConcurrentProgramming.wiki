@@ -1,5 +1,5 @@
 
-**Group member:**
+**Group member**
 
 | NAME  | MATRIC NUMBER |
 | ------------- | ------------- |
@@ -10,26 +10,16 @@
 | AHMAD AL FAEIQ BIN RAHMAT  | WIF170007  |
 | MUHAMAD AIMAN BIN SHAMSUDIN  | WIF170089  |
 
-Role 
+**Role**
 
 
 | NAME  | ROLE | RESPONSIBILITY |
 | --- | --- | --- |
-| MUHAMMAD SYAHIRAN NAZWA BIN SHA'ARI | Leader | Lead and manage software project team  Assigning tasks to project team members |
-| MUHAMMAD FIRDAUS BIN ROSLY | Programmer  | XXX |
-| MUHAMMAD KHAIRUL BIN HAMZAH | Programmer  | XXX |
+| MUHAMMAD SYAHIRAN NAZWA BIN SHA'ARI | Leader /  Project Manager | Lead and manage software project team  Assigning tasks to project team members |
+| MUHAMMAD FIRDAUS BIN ROSLY | Developer | Develop the game using Java and meet the requirements |
+| MUHAMMAD KHAIRUL BIN HAMZAH | Developer | Develop the game using Java and meet the requirements |
 | MUHAMMAD SYAMIL BIN HANIF | Tester | Ensure that the game meet requirements and is free of bugs, errors and defects |
-| MUHAMAD AIMAN BIN SHAMSUDIN | Designer | XXX |
-| AHMAD AL FAEIQ BIN RAHMAT | Video Editor | XXX |
+| MUHAMAD AIMAN BIN SHAMSUDIN | Designer | Create prototypes that represent how real product will behave  Support the development team through the build process |
+| AHMAD AL FAEIQ BIN RAHMAT | Video Editor | Edit all videos required |
 
-* Programmer
-* Designer
-* Programme Tester
-* Video Editor
-
-Responsibility
-shah - be a good leader and ensure each group member perform their own task
-
-Contribution
-shah - 
-
+**Contribution**
