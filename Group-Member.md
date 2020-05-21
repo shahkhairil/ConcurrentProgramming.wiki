@@ -20,6 +20,6 @@
 | MUHAMMAD KHAIRUL BIN HAMZAH | Developer | Develop the game using Java and meet the requirements |
 | MUHAMMAD SYAMIL BIN HANIF | Tester | Ensure that the game meet requirements and is free of bugs, errors and defects |
 | MUHAMAD AIMAN BIN SHAMSUDIN | Designer | Create prototypes that represent how real product will behave<br/>Support the development team through the build process |
-| AHMAD AL FAEIQ BIN RAHMAT | Video Editor | Edit all videos required |
+| AHMAD AL FAEIQ BIN RAHMAT | Designer | Create prototypes that represent how real product will behave<br/>Support the development team through the build process |
 
 **Contribution**
