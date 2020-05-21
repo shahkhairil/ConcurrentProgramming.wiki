@@ -15,7 +15,7 @@
 
 | NAME  | ROLE | RESPONSIBILITY |
 | --- | --- | --- |
-| MUHAMMAD SYAHIRAN NAZWA BIN SHA'ARI | Leader /  Project Manager | Lead and manage software project team  Assigning tasks to project team members |
+| MUHAMMAD SYAHIRAN NAZWA BIN SHA'ARI | Leader /  Project Manager | Lead and manage software project team</br>Assigning tasks to project team members |
 | MUHAMMAD FIRDAUS BIN ROSLY | Developer | Develop the game using Java and meet the requirements |
 | MUHAMMAD KHAIRUL BIN HAMZAH | Developer | Develop the game using Java and meet the requirements |
 | MUHAMMAD SYAMIL BIN HANIF | Tester | Ensure that the game meet requirements and is free of bugs, errors and defects |
