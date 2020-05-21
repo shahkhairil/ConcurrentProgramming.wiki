@@ -8,7 +8,7 @@ week 8 -
 
 Week 9 - Demonstration
 
-Week 10 -
+Week 10 - Develop & Design project
 
 Week 11 - Develop & Design project
 
