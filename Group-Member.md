@@ -13,10 +13,14 @@
 Role 
 
 
-| First Header  | Second Header |
+| NAME  | ROLE |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| XXX  | Leader |
+| XXX  | Programmer  |
+| XXX  | Programmer  |
+| XXX  | Programmer  |
+| XXX  | Designer |
+| XXX  | Video Editor |
 
 * Programmer
 * Designer
