@@ -18,3 +18,5 @@ There are a few issues that we have encounter during create this game:
 2. We have problem connecting the point to make an edge.
 3. We have problem preventing the edges connect to point that already been use.
 
+
+
