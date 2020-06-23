@@ -10,3 +10,11 @@ The program will run for m seconds, or when any one thread has failed to form a 
 **Development tool**
 
 -Netbeans 
+
+**Issue encounter and solution**
+
+There are a few issues that we have encounter during create this game:
+1. We don't know how to create a thread.
+2. We have problem connecting the point to make an edge.
+3. We have problem preventing the edges connect to point that already been use.
+
