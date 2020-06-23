@@ -10,18 +10,3 @@ The program will run for m seconds, or when any one thread has failed to form a 
 **Development tool**
 
 -Netbeans 
-
-**Issue encounter and solution**
-
-There are a few issues that we have encounter during create this game:
-1. We don't know how to create a thread.
-2. We have a problem connecting the point to make an edge.
-3. We have a problem preventing the edges connect to point that already been use.
-
-Solution: 
-1. We implement Runnable to create a thread.
-2. We take random two-point that have been created, then check it first if it the same, 
-   if not we connect it to create and edges.
-
-
-
