@@ -23,3 +23,12 @@
 | AHMAD AL FAEIQ BIN RAHMAT | Designer | Create prototypes that represent how real product will behave<br/>Support the development team through the build process |
 
 **Contribution**
+
+| NAME  | CONTTRIBUTION |
+| ------------- | ------------- |
+| MUHAMMAD SYAHIRAN NAZWA BIN SHA'ARI  | -  |
+| MUHAMAD AIMAN BIN SHAMSUDIN  | -  |
+| MUHAMMAD KHAIRUL BIN HAMZAH  | -  |
+| MUHAMMAD FIRDAUS BIN ROSLY  | -  |
+| AHMAD AL FAEIQ BIN RAHMAT  | -  |
+| MUHAMMAD SYAMIL BIN HANIF  | -  |
