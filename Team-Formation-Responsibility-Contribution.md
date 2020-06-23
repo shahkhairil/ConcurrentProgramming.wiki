@@ -24,11 +24,11 @@
 
 **Contribution**
 
-| NAME  | CONTTRIBUTION |
+| NAME  | CONTRIBUTION |
 | ------------- | ------------- |
-| MUHAMMAD SYAHIRAN NAZWA BIN SHA'ARI  | -  |
-| MUHAMAD AIMAN BIN SHAMSUDIN  | -  |
-| MUHAMMAD KHAIRUL BIN HAMZAH  | -  |
-| MUHAMMAD FIRDAUS BIN ROSLY  | -  |
-| AHMAD AL FAEIQ BIN RAHMAT  | -  |
+| MUHAMMAD SYAHIRAN NAZWA BIN SHA'ARI  | Test the program and adjustment of the coding  |
+| MUHAMMAD FIRDAUS BIN ROSLY  | Test the program and adjustment of the coding  |
+| MUHAMMAD KHAIRUL BIN HAMZAH  | Test the program and adjustment of the coding |
+| MUHAMAD AIMAN BIN SHAMSUDIN  |  Making Report & Compiling video |
+| AHMAD AL FAEIQ BIN RAHMAT  | Making Report & Compiling video  |
 | MUHAMMAD SYAMIL BIN HANIF  | -  |
