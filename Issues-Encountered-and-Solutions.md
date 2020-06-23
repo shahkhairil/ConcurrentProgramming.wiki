@@ -8,5 +8,5 @@
 
 **Solution**:
 1. Do research on the internet and ask for help from the lecturer. 
-2. We implement Runnable to create a thread.
+2. We implementing the Runnable interface to create a thread.
 3. We take random two-point that already been created then we compare it, if not the same we connect it to make a new edge.
